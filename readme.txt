@@ -3,7 +3,7 @@ Contributors: andres-nmg
 Tags: admin, tools, snippets, repository, login, dark mode, branding
 Requires at least: 5.8
 Requires PHP: 7.4
-Stable tag: 3.9.3
+Stable tag: 3.9.4
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -81,6 +81,10 @@ Si el plugin Redirection está activo, en Redirection (debe tener su asistente c
 No. En `wp-admin` y en el login, WordPress solo genera el enlace de recuperación si el error viene de un plugin o un tema, y limita ese email a uno al día por defecto. El aviso va ligado a ese email y no funciona en multisite. Fuera del admin se avisa de cualquier fatal que ocurra después de cargar los mu-plugins, sin enlace de recuperación y como máximo una vez por hora para cada error.
 
 == Changelog ==
+
+= 3.9.4 =
+
+* Apariencia (preset «Hub»): en WordPress 7, al pasar el ratón por la barra superior, el nombre del sitio, la flecha de plegar el menú y los botones en pastilla se ponían en gris oscuro. Vuelven a usar el color de resaltado.
 
 = 3.9.3 =
 

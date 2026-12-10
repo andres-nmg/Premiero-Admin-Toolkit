@@ -889,6 +889,9 @@ CSS;
 			. '#wpadminbar #wp-toolbar .ab-top-secondary>li>.ab-item:focus,#wpadminbar #wp-toolbar .ab-top-secondary>li>.ab-item:active,'
 			. '#wpadminbar #wp-toolbar .quicklinks .menupop ul li a:hover,#wpadminbar #wp-toolbar .quicklinks .menupop ul li a:focus,#wpadminbar #wp-toolbar .quicklinks .menupop ul li a:active,'
 			. '#wpadminbar #wp-toolbar .quicklinks .menupop ul li:hover>a,#wpadminbar #wp-toolbar .quicklinks .menupop.hover ul li a:hover' . $tint
+			// WordPress 7 pinta el fondo oscuro del hover en el elemento de la lista, no en el enlace: se anula
+			// para que solo se vea el tinte del enlace (en la marca, la flecha de plegar y los botones en pastilla).
+			. '#wpadminbar:not(.mobile) #wp-toolbar .ab-top-menu>li:hover,#wpadminbar #wp-toolbar .ab-top-menu>li.hover{background:transparent!important}'
 			. '#wpadminbar #wp-toolbar li:hover .ab-icon:before,#wpadminbar #wp-toolbar li.hover .ab-icon:before,#wpadminbar #wp-toolbar li .ab-item:focus .ab-icon:before,#wpadminbar #wp-toolbar li .ab-item:active .ab-icon:before,'
 			. '#wpadminbar #wp-toolbar li:hover>.ab-item:before,#wpadminbar #wp-toolbar li.hover>.ab-item:before,#wpadminbar #wp-toolbar li>.ab-item:focus:before,#wpadminbar #wp-toolbar li>.ab-item:active:before,'
 			. '#wpadminbar #wp-toolbar li .ab-item:focus .ab-label,#wpadminbar #wp-toolbar li .ab-item:active .ab-label,#wpadminbar #wp-toolbar li:hover .ab-label,#wpadminbar #wp-toolbar li.hover .ab-label' . $icons
